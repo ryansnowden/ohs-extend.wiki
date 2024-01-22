@@ -1,7 +1,5 @@
 # Open Health Stack
 
-https://www.figma.com/file/i9tO2qD1cWltnPmMq0N3vk/Open-Health-Stack?type=design&node-id=54497-24467&mode=design&t=4vCL1gEMLnrRwmVU-11
-
 ### OHS Summary
 
 [Open Health Stack](https://developers.google.com/open-health-stack) provides building blocks for creating next-gen healthcare apps. These open source components save time and make it easier to adopt modern healthcare standards ([HL7® FHIR®](https://www.hl7.org/fhir/index.html)), leading to secure, offline-capable, data-driven solutions for healthcare workers in low-resource settings.
