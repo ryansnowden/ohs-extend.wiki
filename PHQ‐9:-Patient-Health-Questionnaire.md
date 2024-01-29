@@ -26,6 +26,11 @@ The PHQ-9 is widely used in primary care and mental health settings to screen fo
 - **Initial screening**: **Paginated** as it slows down entry and allows them to focus on the question.
 - **Follow-up screenings**: **Long scroll** as familiarity has been established.
 
+## FHIR Integration
+
+[Questionnaire: SDC-PHQ9 (Experimental)](https://build.fhir.org/ig/HL7/sdc/Questionnaire-questionnaire-sdc-profile-example-PHQ9.html)
+- A questionnaire example of how the PHQ-9 could be rendered as a FHIR Questionnaire Resource
+
 ## Scoring breakdown
 
 **Scoring**
@@ -82,17 +87,4 @@ The Patient Health Questionnaire-9 (PHQ-9) has several benefits that make it a p
 9. **Research Utility**: Its standardization and widespread use make it an excellent tool for research studies looking to quantify the severity of depression or the effectiveness of interventions.
 
 While the PHQ-9 has these benefits, it's important to remember that no screening tool is perfect. The PHQ-9 should be used as part of a comprehensive assessment that includes clinical judgment and possibly additional testing if needed.
-
-
-## FHIR Integration
-
-[Questionnaire: SDC-PHQ9 (Experimental)](https://build.fhir.org/ig/HL7/sdc/Questionnaire-questionnaire-sdc-profile-example-PHQ9.html)
-- A questionnaire example of how the PHQ-9 could be rendered as a FHIR Questionnaire Resource
-
-## Design info & considerations
-
-- The PHQ-9 can be conducted as an initital screening and then reviewed by a medical professional. 
-- They will enter a care cycle based on their severity level.
-- This initial screening is recommended to be in a paginated layout as they should be s
-- Over time, a person may be asked to
 
