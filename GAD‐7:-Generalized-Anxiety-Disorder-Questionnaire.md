@@ -1,5 +1,3 @@
-# GAD-7: Generalized Anxiety Disorder Questionnaire
-
 ## About the GAD-7
 
 The GAD-7, which stands for "Generalized Anxiety Disorder 7," is a self-report questionnaire that is commonly used to screen for the presence and severity of generalized anxiety disorder (GAD). The GAD-7 has also been found to be useful in assessing the severity of panic disorder, social anxiety disorder, and post-traumatic stress disorder.
