@@ -1,5 +1,3 @@
-# PHQ-9: Physical Activity Readiness Questionnaire
-
 ## About the PHQ-9
 
 The PHQ-9, which stands for "Patient Health Questionnaire-9," is a self-administered clinical instrument for assessing the presence and severity of depression. It consists of 9 questions that are directly based on the nine diagnostic criteria for major depressive disorder in the DSM-IV (Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition).
