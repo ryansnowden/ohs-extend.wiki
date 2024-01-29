@@ -26,16 +26,11 @@ The PHQ-9 is widely used in primary care and mental health settings to screen fo
 - **Initial screening**: **Paginated** as it slows down entry and allows them to focus on the question.
 - **Follow-up screenings**: **Long scroll** as familiarity has been established.
 
-## FHIR Integration
-
-[Questionnaire: SDC-PHQ9 (Experimental)](https://build.fhir.org/ig/HL7/sdc/Questionnaire-questionnaire-sdc-profile-example-PHQ9.html)
-- A questionnaire example of how the PHQ-9 could be rendered as a FHIR Questionnaire Resource
-
 ## Scoring breakdown
 
 **Scoring**
 
-Each of the nine items is scored from 0 (not at all) to 3 (nearly every day), based on the patient's reported experience of various symptoms over the past two weeks.
+Respondents are asked to indicate how often they have been bothered by each symptom over the past two weeks on a 4-point Likert scale:
 
 - Not at all: 0
 - Several days: 1
@@ -64,6 +59,24 @@ The total score ranges from 0 to 27, with higher scores indicating more severe d
 
 5. "[PHQ-9: Patient Healthcare Questionnaire for Depression](https://www.verywellmind.com/phq-9-patient-healthcare-questionnaire-for-depression-4149685)" on Verywell Mind. This paper discusses the reliability, consistency, validity, and accuracy of the PHQ-9.
 
+## Version of the PHQ
+
+The PHQ comes in several versions, which vary in length and focus:
+
+- PHQ-9: The 9-item depression module from the full PHQ, which is a tool used to diagnose and assess the severity of depression.
+
+- PHQ-8: Similar to the PHQ-9 but without the item assessing suicidal ideation or self-harm, often used in situations where a response to this item would require immediate intervention that cannot be ensured (such as in large-scale surveys or research studies).
+
+- PHQ-2: A shorter version with only 2 questions, focusing on the core symptoms of depression; it is often used as an initial screening tool for depression.
+
+- GAD-7: Although technically a separate tool, the Generalized Anxiety Disorder 7-item scale is often paired with the PHQ instruments in clinical settings for the assessment of anxiety symptoms.
+
+- PHQ-15: A 15-item scale that focuses on somatic symptoms, it is used to assess and monitor somatization severity.
+
+- PHQ-SADS: A combination of the PHQ-9, GAD-7, and Panic Disorder modules, it is a broader screen for anxiety, depression, and panic disorders.
+
+- PHQ: The full Patient Health Questionnaire, which includes modules for a variety of mental health conditions (mood disorders, anxiety disorders, alcohol problems, eating disorders, etc.).
+
 ## Benefits of PHQ-9 over other screening tools
 
 The Patient Health Questionnaire-9 (PHQ-9) has several benefits that make it a popular choice over other depression screening tools:
@@ -87,4 +100,3 @@ The Patient Health Questionnaire-9 (PHQ-9) has several benefits that make it a p
 9. **Research Utility**: Its standardization and widespread use make it an excellent tool for research studies looking to quantify the severity of depression or the effectiveness of interventions.
 
 While the PHQ-9 has these benefits, it's important to remember that no screening tool is perfect. The PHQ-9 should be used as part of a comprehensive assessment that includes clinical judgment and possibly additional testing if needed.
-
