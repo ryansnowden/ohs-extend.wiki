@@ -4,3 +4,6 @@ Notes:
 
 - [PHQ-9: Physical Activity Readiness Questionnaire](https://github.com/ryansnowden/ohs-extend/wiki/PHQ%E2%80%909:-Patient-Health-Questionnaire)
 
+- M-CHAT-R: Modified Checklist for Autism in Toddlers - Revised
+
+- PAR-Q+: Physical Activity Readiness Questionnaire

@@ -2,6 +2,16 @@
 
 The PAR-Q+ (Physical Activity Readiness Questionnaire for Everyone) is an updated and more comprehensive version of the original PAR-Q. It was designed to address the limitations of the PAR-Q by providing a more nuanced assessment of an individual's readiness for physical activity, and it is intended to be more inclusive for people of various ages and levels of health.
 
+## Research
+
+1. Warburton, D. E. R., Jamnik, V. K., Bredin, S. S. D., Gledhill, N., & McKenzie, D. C. (2011). The Physical Activity Readiness Questionnaire for Everyone (PAR-Q+) and electronic Physical Activity Readiness Medical Examination (ePARmed-X+). *Health & Fitness Journal of Canada, 4*(2), 3-23.
+
+2. Bredin, S. S. D., Gledhill, N., Jamnik, V. K., Warburton, D. E. R. (2013). PAR-Q+ and ePARmed-X+: New Risk Stratification and Physical Activity Clearance Strategy for Physicians and Patients Alike. *Canadian Family Physician, 59*(3), 273-277.
+
+3. Warburton, D. E. R., Gledhill, N., Quinney, A. (2001). The Physical Activity Readiness Questionnaire (PAR-Q): A review. *Canadian Journal of Sport Sciences, 26*(3), 192-197.
+
+4. Warburton, D. E. R., Charlesworth, S., Ivey, A., Nettlefold, L., & Bredin, S. S. D. (2011). A systematic review of the evidence for Canada's Physical Activity Guidelines for Adults. *International Journal of Behavioral Nutrition and Physical Activity, 7*, 39.
+
 ## Structure of the PAR-Q+
 
 - The questionnaire starts with a simple "yes" or "no" format, similar to the original PAR-Q.
